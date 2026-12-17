@@ -28,8 +28,8 @@
 
 | Project | What it is | Status |
 | --- | --- | --- |
-| `appsec-journey` | PortSwigger Academy notes in a *vuln → test → rule → fix* format | 🟡 started |
-| `authz-matrix` | YAML matrix of roles × endpoints × owners → pytest/Playwright BOLA/BFLA tests against crAPI and Juice Shop | 🟡 scaffolding |
+| [appsec-journey](https://github.com/SkyRaider56/appsec-journey) | PortSwigger Academy notes in a *vuln → test → rule → fix* format | 🟡 started |
+| [authz-matrix](https://github.com/SkyRaider56/authz-matrix) | YAML matrix of roles × endpoints × owners → pytest/Playwright BOLA/BFLA tests against crAPI and Juice Shop | 🟡 scaffolding |
 
 **Next:** Semgrep rule pack with `ruleid`/`ok` fixtures · `ci-controls-under-test` (supply-chain controls under test) · LLM output → XSS/SSRF/SQLi harness
 
