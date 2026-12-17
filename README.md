@@ -11,6 +11,12 @@
   <a href="https://www.credly.com/users/ilya-kolotovkin-tech"><img src="https://img.shields.io/badge/Credly-FF6B00?style=for-the-badge&logo=credly&logoColor=white" alt="Credly"/></a>
 </p>
 
+## 👨‍💻 Background
+
+- **SDET / AQA Lead at Lenta Tech** (2023 – now): lead 8 automation engineers covering ~40 microservices; ~1,500 automated tests run in 18 minutes in GitLab CI/CD
+- Built a Java 21 framework for REST and gRPC API testing, with gRPC/REST → Kafka data-flow validation across services
+- 10 years in test automation, earlier at FG BCS (Java, BDD, SQL)
+
 ## 🎯 Focus
 
 - **Web & API security testing:** access control (BOLA / BFLA / IDOR), auth & JWT, injection, SSRF
@@ -44,8 +50,8 @@
 ## 🧰 Toolbox
 
 **Security:** Burp Suite · ZAP · ffuf · nuclei · sqlmap · jwt_tool · Semgrep · Trivy · gitleaks  
-**Backend testing:** Java · REST & GraphQL APIs · Postman · SQL / PostgreSQL  
-**Platform:** Docker · GitLab CI · Jenkins · PostgreSQL · Linux
+**Backend testing:** Java 21 · REST & gRPC APIs · Kafka · Playwright · Postman · SQL  
+**Platform:** GitLab CI/CD · Docker · Gradle (custom plugins) · Nexus · Jenkins · Linux
 
 <!--
 ## 🤝 Contributions   (add once there are merged upstream PRs: semgrep-rules, garak/PyRIT, Juice Shop)
