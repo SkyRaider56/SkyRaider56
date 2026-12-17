@@ -1,6 +1,6 @@
 <h1 align="center">Hi, I'm Ilya 👋</h1>
 <p align="center">
-  <b>QA Automation Engineer → Application Security</b><br/>
+  <b>SDET → Application Security</b><br/>
   I turn vulnerabilities into security regression tests that run in CI:<br/>
   red on the vulnerable build, green after the fix, and the bug never comes back.
 </p>
