@@ -1,54 +1,42 @@
-
-<h1 align='center'>
- Hi there  <img src="https://media.giphy.com/media/hvRJCLFzcasrR4ia7z/giphy.gif" width="30px"/> I'm Ilya 👨‍💻
-</h1>
-<p align='center'>
-QA Automation Engineer.
-Dreaming of being SDET
+<h1 align="center">Hi, I'm Ilya 👋</h1>
+<p align="center">
+  <b>QA Automation Engineer → Application Security</b><br/>
+  I turn vulnerabilities into security regression tests that run in CI:<br/>
+  red on the vulnerable build, green after the fix, and the bug never comes back.
 </p>
 
-<h2 align='center'>
-💻 Tech Stack:
-</h2>
-<p align='center'>
-  <img src="https://github.com/devicons/devicon/blob/master/icons/java/java-original-wordmark.svg" title="Java" alt="Java" width="40" height="40"/>&nbsp;  
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/selenium/selenium-original.svg"title="Silenium" alt="Silenium" width="40" height="40" />
-  <img src="https://deviconapi.vercel.app/cucumber?color=00A818ff&size=128" alt="cucumber" title="cucumber" width="40" height="40"/>
-  <img src="https://github.com/gilbarbara/logos/blob/main/logos/intellij-idea.svg" alt="intellij" title="intellij" width="40" height="40"/>
-  <img src="https://avatars.githubusercontent.com/u/10251060?s=200&v=4" alt="postman" title="postman" width="40" height="40"/>
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/postgresql/postgresql-original-wordmark.svg" title="PostgreSQL" **alt="PostgreSQL" width="40" height="40"/>
-  <img src="https://deviconapi.vercel.app/gitlab?version=plain-wordmark&color=E24329ff&size=128" alt="gitlab" title="gitlab"  width="40" height="40"/>
-  <img src="https://deviconapi.vercel.app/jenkins?color=F0D6B7ff&size=40" alt="jenkins" title="jenkins"/>
-  <img src="https://deviconapi.vercel.app/jira?color=2684FFff&size=128" alt="jira" title="jira" width="40" height="40"/>
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/confluence/confluence-original-wordmark.svg" title="Confluence" **alt="Confluence" width="40"       height="40"/>  
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/apache/apache-original-wordmark.svg" title="Apache" **alt="Apache" width="40" height="40"/>
-  <img src="https://deviconapi.vercel.app/docker?color=019BC6ff&size=128" alt="docker" title="docker" width="40" height="40"/>
-  <img src="https://deviconapi.vercel.app/ubuntu?color=DD4814ff&size=128" alt="ubuntu" title="ubuntu" width="40" height="40"/>
-  <img src="https://deviconapi.vercel.app/graphql?color=E434AAff&size=128" alt="graphql" title="graphql" width="40" height="40"/>
+<p align="center">
+  <a href="https://www.linkedin.com/in/ilya-kolotovkin/"><img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/></a>
+  <a href="mailto:skyraider565@gmail.com"><img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"/></a>
 </p>
 
-<p align='center'>
-  📫 How to reach me: <a href='mailto:skyraider565@gmail.com'>skyraider565@gmail.com</a>
-</p>
+## 🎯 Focus
 
-<p align='center'>
-  
-  <a href="https://www.linkedin.com/in/ilya-kolotovkin/">
-    <img src="https://img.shields.io/badge/linkedin-%230077B5.svg?&style=for-the-badge&logo=linkedin&logoColor=white" />
-  </a>&nbsp;&nbsp;
-</p>
+- **Web & API security testing:** access control (BOLA / BFLA / IDOR), auth & JWT, injection, SSRF
+- **Security as code:** authorization matrices → generated tests, custom Semgrep rules with fixtures
+- **DevSecOps & supply chain:** testing that CI security controls actually catch attacks
+- **AI / LLM application security:** measuring how classic bugs leak through LLM output
+
+## 🔭 Working on now
+
+| Project | What it is | Status |
+| --- | --- | --- |
+| `appsec-journey` | PortSwigger Academy notes in a *vuln → test → rule → fix* format | 🟡 started |
+| `authz-matrix` | YAML matrix of roles × endpoints × owners → pytest/Playwright BOLA/BFLA tests against crAPI and Juice Shop | 🟡 scaffolding |
+
+**Next:** Semgrep rule pack with `ruleid`/`ok` fixtures · `ci-controls-under-test` (supply-chain controls under test) · LLM output → XSS/SSRF/SQLi harness
+
+## 🏆 Certification
+
+- 📚 Burp Suite Certified Practitioner (BSCP), target mid-2027
+
+## 🧰 Toolbox
+
+**Security:** Burp Suite · ZAP · ffuf · nuclei · sqlmap · jwt_tool · Semgrep · Trivy · gitleaks  
+**Testing:** Java · Selenium · Cucumber · Postman · REST & GraphQL APIs  
+**Platform:** Docker · GitLab CI · Jenkins · PostgreSQL · Linux
 
 <!--
-**SkyRaider56/SkyRaider56** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
-
-Here are some ideas to get you started:
-
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
+## 🤝 Contributions   (add once there are merged upstream PRs: semgrep-rules, garak/PyRIT, Juice Shop)
+## ✍️ Writing         (add links to write-ups: "BOLA → regression test", etc.)
 -->
