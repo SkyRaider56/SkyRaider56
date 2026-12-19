@@ -23,6 +23,7 @@
 - **Security as code:** authorization matrices → generated tests, custom Semgrep rules with fixtures
 - **DevSecOps & supply chain:** testing that CI security controls actually catch attacks
 - **AI / LLM application security:** measuring how classic bugs leak through LLM output
+- 🚀 **Goal:** Application / Product Security Engineer
 
 ## 🔭 Working on now
 
@@ -47,11 +48,54 @@
   <a href="https://www.credly.com/badges/aeb7c86f-5b13-4839-9562-da47873f7a7c/public_url"><img src="https://images.credly.com/images/7cf036b0-c609-4378-a7be-9969e1dea7ab/blob" alt="AWS Knowledge: Cloud Essentials (AWS)" title="AWS Knowledge: Cloud Essentials (AWS)" width="90"/></a>
 </p>
 
-## 🧰 Toolbox
+<!-- PORTSWIGGER:START -->
+## 🧪 PortSwigger Web Security Academy
 
-**Security:** Burp Suite · ZAP · ffuf · nuclei · sqlmap · jwt_tool · Semgrep · Trivy · gitleaks  
-**Backend testing:** Java 21 · REST & gRPC APIs · Kafka · Playwright · Postman · SQL  
-**Platform:** GitLab CI/CD · Docker · Gradle (custom plugins) · Nexus · Jenkins · Linux
+Road to **Burp Suite Certified Practitioner**. Level: **Newbie**, updated 2026-12-19.
+
+| Level | Progress | Labs |
+| --- | --- | --- |
+| 🟢 Apprentice | `███░░░░░░░░░░░░░░░░░` 14% | 9 / 64 |
+| 🔵 Practitioner | `░░░░░░░░░░░░░░░░░░░░` 0% | 0 / 174 |
+| 🟣 Expert | `░░░░░░░░░░░░░░░░░░░░` 0% | 0 / 41 |
+| **Total** | `█░░░░░░░░░░░░░░░░░░░` 3% | **9 / 279** |
+
+**BSCP exam readiness:** not ready yet
+
+| Mystery labs | Practice exam | Practitioner labs (all topics) | Specific labs |
+| --- | --- | --- | --- |
+| 0 / 5 | 0 / 1 | 0 / 23 | 0 / 8 |
+<!-- PORTSWIGGER:END -->
+
+## 🧰 Tech stack & arsenal
+
+### ⚔️ Security
+![Burp Suite](https://img.shields.io/badge/Burp_Suite-FF6633?style=for-the-badge&logo=burpsuite&logoColor=white)
+![ZAP](https://img.shields.io/badge/ZAP-00549E?style=for-the-badge)
+![Semgrep](https://img.shields.io/badge/Semgrep-2F7D4F?style=for-the-badge&logo=semgrep&logoColor=white)
+![Trivy](https://img.shields.io/badge/Trivy-1904DA?style=for-the-badge&logo=trivy&logoColor=white)
+![gitleaks](https://img.shields.io/badge/gitleaks-E34234?style=for-the-badge)
+![nuclei](https://img.shields.io/badge/nuclei-4B0082?style=for-the-badge)
+![ffuf](https://img.shields.io/badge/ffuf-333333?style=for-the-badge)
+![sqlmap](https://img.shields.io/badge/sqlmap-1F6E43?style=for-the-badge)
+![jwt_tool](https://img.shields.io/badge/jwt_tool-000000?style=for-the-badge&logo=jsonwebtokens&logoColor=white)
+
+### 🧪 Backend testing
+![Java 21](https://img.shields.io/badge/Java_21-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white)
+![REST](https://img.shields.io/badge/REST-005571?style=for-the-badge)
+![gRPC](https://img.shields.io/badge/gRPC-244C5A?style=for-the-badge)
+![Apache Kafka](https://img.shields.io/badge/Apache_Kafka-231F20?style=for-the-badge&logo=apachekafka&logoColor=white)
+![Playwright](https://img.shields.io/badge/Playwright-2EAD33?style=for-the-badge&logo=playwright&logoColor=white)
+![Postman](https://img.shields.io/badge/Postman-FF6C37?style=for-the-badge&logo=postman&logoColor=white)
+![SQL](https://img.shields.io/badge/SQL-336791?style=for-the-badge&logo=postgresql&logoColor=white)
+
+### ⚙️ Platform & CI
+![GitLab CI/CD](https://img.shields.io/badge/GitLab_CI%2FCD-FC6D26?style=for-the-badge&logo=gitlab&logoColor=white)
+![Docker](https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white)
+![Gradle](https://img.shields.io/badge/Gradle-02303A?style=for-the-badge&logo=gradle&logoColor=white)
+![Nexus](https://img.shields.io/badge/Nexus-1B1C30?style=for-the-badge&logo=sonatype&logoColor=white)
+![Jenkins](https://img.shields.io/badge/Jenkins-D24939?style=for-the-badge&logo=jenkins&logoColor=white)
+![Linux](https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black)
 
 <!--
 ## 🤝 Contributions   (add once there are merged upstream PRs: semgrep-rules, garak/PyRIT, Juice Shop)
