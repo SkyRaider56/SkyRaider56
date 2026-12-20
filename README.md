@@ -48,23 +48,6 @@
   <a href="https://www.credly.com/badges/aeb7c86f-5b13-4839-9562-da47873f7a7c/public_url"><img src="https://images.credly.com/images/7cf036b0-c609-4378-a7be-9969e1dea7ab/blob" alt="AWS Knowledge: Cloud Essentials (AWS)" title="AWS Knowledge: Cloud Essentials (AWS)" width="90"/></a>
 </p>
 
-## 🧪 PortSwigger Web Security Academy
-
-Road to **Burp Suite Certified Practitioner**. Level: **Newbie**, updated 2026-12-19.
-
-| Level | Progress | Labs |
-| --- | --- | --- |
-| 🟢 Apprentice | `███░░░░░░░░░░░░░░░░░` 14% | 9 / 64 |
-| 🔵 Practitioner | `░░░░░░░░░░░░░░░░░░░░` 0% | 0 / 174 |
-| 🟣 Expert | `░░░░░░░░░░░░░░░░░░░░` 0% | 0 / 41 |
-| **Total** | `█░░░░░░░░░░░░░░░░░░░` 3% | **9 / 279** |
-
-**BSCP exam readiness:** not ready yet
-
-| Mystery labs | Practice exam | Practitioner labs (all topics) | Specific labs |
-| --- | --- | --- | --- |
-| 0 / 5 | 0 / 1 | 0 / 23 | 0 / 8 |
-
 ## 🧰 Tech stack & arsenal
 
 ### ⚔️ Security
